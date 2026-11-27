@@ -1,0 +1,7 @@
+schema_version: 1
+modules:
+  core:
+    paths:
+      - "**/*"
+    depends_on: []
+    criticality: normal
